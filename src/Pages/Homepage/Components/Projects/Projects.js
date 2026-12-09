@@ -1,0 +1,46 @@
+function Projects(){
+    return(
+        <section className='block-container'>
+            <div className='block-content'>
+                <div className='block-title-container'>
+                    <h3 className='block-title'>Proyectos</h3>
+                </div>
+
+                <div className="d-flex-center-center gap-20">
+                    <div className="d-flex-column gap-10">
+                        <p className="title-impact">Trabajos recientes</p>
+
+                        <p className="title">Algunos de los proyectos que he desarrollado.</p>
+
+                        <a href="" className="button-link button-link-5 margin-right">
+                            <p className="button-link-text">Ver todos</p>
+                            <span class="material-symbols-outlined">arrow_outward</span>
+                        </a>
+                    </div>
+
+                    <div className="d-grid-3-2-1 gap-20">
+                        <div className="d-flex-column bg-component padding-20 gap-10">
+                            <span class="material-symbols-outlined simple-super-icon">computer</span>
+                            <p className="title">Sitios web</p>
+                            <p className="text">Presencial profesional para tu marca o negocio</p>
+                        </div>
+
+                        <div className="d-flex-column bg-component padding-20 gap-10">
+                            <span class="material-symbols-outlined simple-super-icon">computer</span>
+                            <p className="title">Aplicaciones web</p>
+                            <p className="text">Presencial profesional para tu marca o negocio</p>
+                        </div>
+
+                        <div className="d-flex-column bg-component padding-20 gap-10">
+                            <span class="material-symbols-outlined simple-super-icon">computer</span>
+                            <p className="title">Optimización SEO</p>
+                            <p className="text">Presencial profesional para tu marca o negocio</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    )
+}
+
+export default Projects;

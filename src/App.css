@@ -27,7 +27,7 @@
 
     --black-t-white: #000000;
 
-    --component: #939393;
+    --component: #eeeeee;
 
     --mx-w-content: 1440px;
 
@@ -61,6 +61,18 @@ body.dark-mode{
     margin-top: 64px;
 }
 
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+/**/
+
+.bg-component{
+    background: var(--component);
+}
+
 /**/
 
 .block-container{
@@ -81,12 +93,37 @@ body.dark-mode{
     display: flex;
     align-items: center;
     justify-content: left;
+    position: relative;
+    padding-left: 15px;
+
+    margin-bottom: 20px;
+}
+
+.block-title-container::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    display: flex;
+    background: var(--black-t-white);
 }
 
 .block-title{
     width: auto;
     display: flex;
-    font-size: 22px;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: -1px;
+    color: var(--black-t-white);
+}
+
+.title-impact{
+    font-weight: bold;
+    font-size: 42px;
+    color: var(--black-t-white);
 }
 
 /**/
@@ -94,6 +131,16 @@ body.dark-mode{
 .text{
     transition: var(--t-200ms-linear);
     color: var(--text);
+}
+
+.title{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.simple-super-icon{
+    font-size: 44px;
+    color: var(--black-t-white);
 }
 
 .d-flex{
@@ -117,6 +164,11 @@ body.dark-mode{
     justify-content: left;
 }
 
+.d-grid-3-2-1{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
 .gap-5{
     gap: 5px;
 }
@@ -131,6 +183,10 @@ body.dark-mode{
 
 .margin-top-20{
     margin-top: 20px;
+}
+
+.padding-20{
+    padding: 20px;
 }
 
 button{
@@ -261,6 +317,24 @@ button{
     color: var(--white);
 }
 
+.button-link-5{
+    width: auto;
+    height: auto;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-link-5 .button-link-text,
+.button-link-5 span{
+    color: var(--text);
+}
+
+.button-link-5 .button-link-text{
+    text-decoration: underline;
+}
+
 .text-center{
     text-align: center;
 }
@@ -279,6 +353,10 @@ body.theme-dark .text-black-to-white{
 
 body.theme-dark .text-white-to-black{
     color: #000;
+}
+
+.margin-right{
+    margin-right: auto;
 }
 
 .margin-bottom-10{
