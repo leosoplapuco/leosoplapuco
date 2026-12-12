@@ -1,0 +1,11 @@
+footer{
+    background-color: var(--footer);
+    width: 100%;
+    padding: 40px 20px;
+
+    display: flex;
+}
+
+.footer{
+    margin: auto;
+}

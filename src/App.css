@@ -16,6 +16,7 @@
     --text: #555;
 
     --header: #FFFFFF;
+    --footer: #212121;
 
     --white: #FFFFFF;
 
@@ -65,6 +66,12 @@ main{
     display: flex;
     flex-direction: column;
     gap: 100px;
+}
+
+/**/
+
+.w-100{
+    width: 100%;
 }
 
 /**/
@@ -158,6 +165,12 @@ main{
     justify-content: center;
 }
 
+.d-flex-center-between{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
 .d-flex-center-left{
     display: flex;
     align-items: center;
@@ -167,6 +180,16 @@ main{
 .d-grid-3-2-1{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+}
+
+.d-grid-auto-1fr{
+    display: grid;
+    grid-template-columns: auto 1fr;
+}
+
+.d-grid-1fr-2fr{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
 }
 
 .gap-5{
@@ -187,6 +210,14 @@ main{
 
 .padding-20{
     padding: 20px;
+}
+
+.padding-10-0{
+    padding: 10px 0;
+}
+
+.padding-20-0{
+    padding: 20px 0;
 }
 
 button{

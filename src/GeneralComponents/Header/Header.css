@@ -250,6 +250,8 @@ header{
     background: var(--header);
     transition: var(--t-200ms-linear);
 
+    z-index: 999;
+
     opacity: 0;
     pointer-events: none;
     user-select: none;
