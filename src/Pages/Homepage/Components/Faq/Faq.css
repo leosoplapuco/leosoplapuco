@@ -1,0 +1,30 @@
+.hp-faq-tag{
+    display: flex;
+    flex-direction: column;
+
+    border-bottom: 1px solid var(--component);
+}
+
+.hp-faq-tag:nth-last-child(1){
+    border-bottom: 0;
+}
+
+.hp-faq-tag-title{
+    width: 100%;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    cursor: pointer;
+}
+
+.hp-faq-tag-content{
+    height: 0;
+    overflow: hidden;
+}
+
+.hp-faq-tag.active .hp-faq-tag-content{
+    height: auto;
+    padding-bottom: 10px;
+}

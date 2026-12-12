@@ -53,21 +53,26 @@
                 },
                 {
                     "id": 2,
+                    "item": "Servicios",
+                    "item-link": "/"
+                },
+                {
+                    "id": 3,
+                    "item": "Proyectos",
+                    "item-link": "/proyectos/"
+                },
+                {
+                    "id": 4,
                     "item": "Sobre mi",
                     "item-link": "/sobre-mi/"
                 },
                 {
-                    "id": 3,
-                    "item": "clientes",
-                    "item-link": "/clientes/"
-                },
-                {
-                    "id": 4,
-                    "item": "Soporte técnico",
+                    "id": 5,
+                    "item": "Soporte",
                     "item-link": "/soporte/"
                 },
                 {
-                    "id": 5,
+                    "id": 6,
                     "item": "Contacto",
                     "item-link": "/contacto/"
                 }
