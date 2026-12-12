@@ -12,7 +12,7 @@ function Projects(){
 
                         <p className="title">Algunos de los proyectos que he desarrollado.</p>
 
-                        <a href="" className="button-link button-link-5 margin-right">
+                        <a href="/" className="button-link button-link-5 margin-right">
                             <p className="button-link-text">Ver todos</p>
                             <span class="material-symbols-outlined">arrow_outward</span>
                         </a>

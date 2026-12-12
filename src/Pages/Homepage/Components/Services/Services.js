@@ -14,7 +14,7 @@ function Services(){
 
                         <p className="title">Soluciones web modernas, escalables y enfocadas en tus objetivos.</p>
 
-                        <a href="" className="button-link button-link-5 margin-right">
+                        <a href="/" className="button-link button-link-5 margin-right">
                             <p className="button-link-text">Conoce más</p>
                             <span class="material-symbols-outlined">arrow_outward</span>
                         </a>
